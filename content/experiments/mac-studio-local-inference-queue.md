@@ -81,7 +81,7 @@ E02's queue table listed 70 GB RAM. The experiment spec listed ~40 GB. The budge
 
 ## Final Summary
 
-Pending. The queue has a registration and, for E01, a run in progress. It does not yet have a serving decision.
+E01 has finished and stays a draft. The measured best is n-max 2 at 1.35x (82.0 tok/s against an off leg of 60.7). The point prediction of n-max 3 or 4 missed; the pre-registered confirm rule, which allowed 2, held. The other posts are still open, and the queue does not yet have a full serving decision.
 
 The open decisions, one per post:
 
