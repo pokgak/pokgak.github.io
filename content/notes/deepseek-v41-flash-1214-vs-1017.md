@@ -2,7 +2,6 @@
 title: "DeepSeek V4.1 Flash 1214 vs 1017 on ten SRE scenarios"
 date: 2026-12-16T18:45:00+0800
 tags: [ai, benchmarks, agents, sre, deepseek]
-draft: true
 ---
 
 I reran DeepSeek-V4.1-Flash-1214 (14 Dec 2026) on the ten ITBench SRE scenarios from the 1017 run (17 Oct). High effort moved from 30.0% to 40.6%. On these ten scenarios the gain is real: mostly 1214 naming the chaos object, and the largest piece, S31, agreeing with a label the snapshot contradicts.
